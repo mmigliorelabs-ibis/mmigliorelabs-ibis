@@ -7,7 +7,7 @@
     <a href="https://huggingface.co/MMiglioreLabs/IBIS-M3-4.6B-Preview"><img src="https://img.shields.io/badge/Hugging_Face-IBIS--M3--4.6B--Preview-ffcc00?style=for-the-badge" alt="Hugging Face" /></a>
     <a href="https://doi.org/10.5281/zenodo.24781510"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24781510-1682d4?style=for-the-badge" alt="Zenodo DOI" /></a>
     <a href="https://mmiglioreibis.com/supporta.html?lang=en"><img src="https://img.shields.io/badge/Fund_GPU_Hours-RTX_PRO_6000-f59e0b?style=for-the-badge" alt="Fund GPU" /></a>
-    <a href="https://mmiglioreibis.com/servizi.html?lang=en"><img src="https://img.shields.io/badge/B2B_Offline_AI-GDPR_%2F_DSGVO-22c55e?style=for-the-badge" alt="Offline AI Services" /></a>
+    <a href="https://mmiglioreibis.com/servizi.html?lang=en"><img src="https://img.shields.io/badge/Business_Interest-v1.0_License-22c55e?style=for-the-badge" alt="Future v1.0 Business License Interest" /></a>
   </p>
 </div>
 
